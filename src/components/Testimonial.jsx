@@ -7,7 +7,7 @@ const Testimonial = () => {
         <div className="max-w-4xl mx-auto">
 
           <div className="p-8 flex flex-col lg:flex-row justify-between">
-            <div className="absolute bg-white w-3/4 h-3/4 z-0"></div>
+            <div className="absolute bg-white w-3/4 h-52 z-0"></div>
             {/* Left side - Image and Rating */}
             <div className="lg:w-1/3 text-center">
               <div className="relative mb-6">
@@ -20,16 +20,13 @@ const Testimonial = () => {
                   </div>
                   
                   {/* Rating Badge - positioned on top-left corner of image */}
-                  <div className="absolute top-2 left-2 z-10">
-                    <div className="bg-yellow-400 px-3 py-1 rounded-lg flex items-center space-x-1">
+                  <div className="absolute top-0 left-0 z-10">
+                    <div className="bg-teal-700 px-3 py-6 flex items-center space-x-1" style={{borderRadius: '0 0 50% 50%'}}>
                       <span className="text-green-600 text-sm">⭐</span>
                       <span className="text-white text-sm font-semibold">5.0</span>
                     </div>
                   </div>
                 </div>
-                
-                {/* Yellow background rectangle */}
-                <div className="absolute inset-0 bg-yellow-400 -z-10 transform scale-110" style={{borderRadius: '0 0 24px 24px'}}></div>
               </div>
             </div>
             
@@ -47,7 +44,7 @@ const Testimonial = () => {
               </div>
               
               {/* Navigation Arrows */}
-              <div className="flex space-x-4">
+              <div className="flex space-x-4 pt-12">
                 <button className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center hover:bg-gray-400 transition-colors">
                   <div className="w-0 h-0 border-r-[8px] border-r-gray-600 border-t-[6px] border-t-transparent border-b-[6px] border-b-transparent"></div>
                 </button>
