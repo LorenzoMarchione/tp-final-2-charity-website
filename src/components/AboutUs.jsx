@@ -22,7 +22,7 @@ const AboutUs = () => {
           </div>
           
           {/* Right side - Content */}
-          <div className="lg:w-1/2 h-80 bg-white flex items-center pl-32 z-0 absolute left-1/3">
+          <div className="lg:w-1/2 h-80 bg-white flex items-center pl-32 z-0 absolute left-1/3 shadow-lg">
             <div className="max-w-lg p-8">
               <h2 className="text-4xl font-bold text-teal-800 mb-4">
                 About Us

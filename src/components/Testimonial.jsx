@@ -7,7 +7,8 @@ const Testimonial = () => {
         <div className="max-w-4xl mx-auto">
 
           <div className="p-8 flex flex-col lg:flex-row justify-between">
-            <div className="absolute bg-white w-3/4 h-52 z-0"></div>
+            {/* fondo blanco del testimonio */}
+            <div className="absolute bg-white w-3/4 h-52 z-0 shadow-lg"></div>
             {/* Left side - Image and Rating */}
             <div className="lg:w-1/3 text-center">
               <div className="relative mb-6">
