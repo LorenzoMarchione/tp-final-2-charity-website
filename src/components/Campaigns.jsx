@@ -1,4 +1,7 @@
 import React from 'react';
+import covid from '../assets/images/covid.jpg';
+import food from '../assets/images/food.jpg';
+import waterbottle from '../assets/images/water-bottle.jpg';
 
 const Campaigns = () => {
   return (
@@ -17,12 +20,9 @@ const Campaigns = () => {
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="bg-white rounded-lg overflow-hidden shadow-lg">
-                <div className="w-full h-48 bg-purple-200 rounded-t-lg flex items-center justify-center">
-                  <div className="text-center text-purple-600">
-                    <div className="text-4xl mb-2">💉</div>
-                    <p className="text-sm">Two syringes with purple liquid</p>
-                  </div>
+              <div className="bg-white overflow-hidden shadow-lg">
+                <div className="w-full h-48 bg-purple-200 flex items-center justify-center">
+                  <img src={covid} alt="covid" className="w-full h-full object-fill" />
                 </div>
                 <div className="p-6 text-center">
                   <h3 className="text-xl font-semibold text-gray-700">
@@ -31,12 +31,9 @@ const Campaigns = () => {
                 </div>
               </div>
               
-              <div className="bg-white rounded-lg overflow-hidden shadow-lg">
-                <div className="w-full h-48 bg-green-200 rounded-t-lg flex items-center justify-center">
-                  <div className="text-center text-green-600">
-                    <div className="text-4xl mb-2">🛍️</div>
-                    <p className="text-sm">Hands holding grocery bag</p>
-                  </div>
+              <div className="bg-white overflow-hidden shadow-lg">
+                <div className="w-full h-48 bg-green-200 flex items-center justify-center">
+                  <img src={food} alt="foodbag" className="w-full h-full object-fill" />
                 </div>
                 <div className="p-6 text-center">
                   <h3 className="text-xl font-semibold text-gray-700">
@@ -48,12 +45,9 @@ const Campaigns = () => {
           </div>
           
           <div className="lg:w-1/3 flex flex-col">
-            <div className="bg-white rounded-lg overflow-hidden shadow-lg mb-8 flex-1 flex flex-col">
-              <div className="w-full flex-1 bg-blue-200 rounded-t-lg flex items-center justify-center">
-                <div className="text-center text-blue-600">
-                  <div className="text-4xl mb-2">💧</div>
-                  <p className="text-sm">Water bottle with cork</p>
-                </div>
+            <div className="bg-white overflow-hidden shadow-lg mb-8 flex-1 flex flex-col">
+              <div className="w-full flex-1 bg-blue-200 flex items-center justify-center">
+                <img src={waterbottle} alt="waterbottle" className="w-full max-h-96" />
               </div>
               <div className="p-6 text-center">
                 <h3 className="text-xl font-semibold text-gray-700">

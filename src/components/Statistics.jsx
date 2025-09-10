@@ -1,12 +1,12 @@
 import React from 'react';
+import { Gift, HandHeart, Megaphone, Icon } from "lucide-react";
+import { peace } from "@lucide/lab";
 
 const Statistics = () => {
   const stats = [
     {
       icon: (
-        <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center">
-          <div className="text-teal-800 text-2xl">👥❤️</div>
-        </div>
+        <HandHeart className="w-16 h-16 text-white" />
       ),
 
         number: "985+",
@@ -15,27 +15,21 @@ const Statistics = () => {
     },
     {
       icon: (
-        <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center">
-          <div className="text-teal-800 text-2xl">🎁❤️</div>
-        </div>
+        <Gift className="w-16 h-16 text-white" />
       ),
       number: "$10 M",
       description: "Money Donated"
     },
     {
       icon: (
-        <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center">
-          <div className="text-teal-800 text-2xl">📢</div>
-        </div>
+        <Megaphone className="w-16 h-16 text-white" />
       ),
       number: "12+",
       description: "Active Campaigns"
     },
     {
       icon: (
-        <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center">
-          <div className="text-teal-800 text-2xl">🤝❤️</div>
-        </div>
+        <Icon iconNode={peace} className="w-16 h-16 text-white" />
       ),
       number: "$60 M",
       description: "Charity in last Year"

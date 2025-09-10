@@ -1,32 +1,36 @@
 import React from 'react';
+import persona1 from '../assets/images/persona1-removebg.png';
+import persona2 from '../assets/images/persona2-removebg.png';
+import persona3 from '../assets/images/persona3-removebg.png';
+import persona4 from '../assets/images/persona4-removebg.png';
 
 const Team = () => {
   const teamMembers = [
     {
       name: "Lily Gomez",
       position: "Founder",
-      image: "👩‍💼",
+      image: <img src={persona1} alt="persona1" className="absolute bottom-0 right-0" />,
       bgColor: "bg-yellow-300",
       accentColor: "border-yellow-500"
     },
     {
       name: "Dm Lincoln",
       position: "Co-Founder",
-      image: "👨‍💼",
+      image: <img src={persona2} alt="persona2" className="w-full h-full object-cover" />,
       bgColor: "bg-teal-600",
       accentColor: "border-teal-800"
     },
     {
       name: "Serena Mei",
       position: "Manager",
-      image: "👩‍💼",
+      image: <img src={persona3} alt="persona3" className="w-full h-full object-cover" />,
       bgColor: "bg-yellow-300",
       accentColor: "border-yellow-500"
     },
     {
       name: "Abdel Latif",
       position: "Supervisor",
-      image: "👨‍💼",
+      image: <img src={persona4} alt="persona4" className="w-full h-full object-cover" />,
       bgColor: "bg-teal-600",
       accentColor: "border-teal-800"
     }

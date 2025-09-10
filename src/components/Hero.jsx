@@ -1,4 +1,7 @@
 import React from 'react';
+import arrow from '../assets/ondulating_arrow.svg';
+import fatherSon from '../assets/images/father-son.jpg';
+
 
 const Hero = () => {
   return (
@@ -17,24 +20,15 @@ const Hero = () => {
           </p>
           
           {/* Action buttons and video player section */}
-          <div className="flex justify-between items-center py-12 pr-16 space-x-6">
+          <div className="flex justify-around py-12 pr-16 space-x-6">
             {/* Donate button */}
-            <button className="bg-teal-800 text-white px-8 py-4 font-semibold hover:bg-teal-700 transition-colors">
+            <button className="bg-teal-800 text-white self-center px-8 py-4 font-semibold hover:bg-teal-700 transition-colors">
               Donate Now
             </button>
             
             {/* Arrow pointing to video button */}
-            <div className="flex items-center">
-              <svg className="w-16 h-8" viewBox="0 0 64 32" fill="none">
-                <path 
-                  d="M 8,16 Q 16,8 24,16 Q 32,24 40,16 Q 48,8 56,16" 
-                  stroke="#6B7280" 
-                  strokeWidth="2" 
-                  fill="none"
-                  strokeLinecap="round"
-                />
-                <circle cx="56" cy="16" r="2" fill="#374151"/>
-              </svg>
+            <div className="flex items-center pr-12">
+              <img className="w-24 h-8" src={arrow} alt="arrow" />
             </div>
             
             {/* Video player with circular text */}
@@ -73,14 +67,8 @@ const Hero = () => {
       {/* Right side - Image section */}
       <div className="w-1/2 bg-yellow-400 flex items-stretch">
         {/* Main image container */}
-        <div className="w-5/6 bg-gray-300 overflow-hidden">
-          {/* Placeholder for the actual image */}
-          <div className="w-full h-full bg-gradient-to-br from-gray-400 to-gray-500 flex items-center justify-center">
-            <div className="text-center text-white">
-              <div className="text-6xl mb-4">👨‍👦</div>
-              <p className="text-lg">Man and boy with soccer ball</p>
-            </div>
-          </div>
+        <div className="w-5/6 overflow-hidden">
+            <img className="w-full h-full" src={fatherSon} alt="hero" />
         </div>
       </div>
     </section>

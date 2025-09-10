@@ -1,22 +1,18 @@
 import React from 'react';
+import aboutus from '../assets/images/about-us.jpg';
 
 const AboutUs = () => {
   return (
     <section className="bg-amber-50 py-20 relative">
      
-      <div className="container mx-auto px-4 pt-8 border-t-1 border-gray-800">
+      <div className="container mx-auto px-4 pt-16 border-t-1 border-gray-800">
         <div className="flex flex-col lg:flex-row items-end gap-0">
           {/* Left side - Image */}
           <div className="z-10">
             <div className="static">
               <div className="w-96 h-96 bg-gray-300 overflow-hidden" style={{borderRadius: '100% 100% 0 0'}}>
                 {/* Placeholder for the actual image */}
-                <div className="w-full h-full bg-gradient-to-br from-gray-400 to-gray-500 flex items-center justify-center">
-                  <div className="text-center text-white">
-                    <div className="text-6xl mb-4">👨‍👩‍💼</div>
-                    <p className="text-lg">Man and woman with volunteer lanyards</p>
-                  </div>
-                </div>
+                <img src={aboutus} alt="aboutus" className="w-full h-full object-cover" />
               </div>
             </div>
           </div>
