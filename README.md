@@ -32,6 +32,6 @@ Sitio web moderno para una organización de caridad llamada "Ta!". El proyecto p
 
 ## Link al Deploy
 
-[Ver sitio en vivo](https://tu-deploy-url.com)
+[Ver sitio en vivo](https://tp-final-2-charity-website.vercel.app/)
 
 ---
