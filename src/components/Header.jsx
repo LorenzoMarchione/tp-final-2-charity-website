@@ -5,8 +5,8 @@ const Header = () => {
     <header className="flex min-h-[80px]">
       {/* Left side - Logo */}
       <div className="w-1/2 bg-crema flex items-center px-16">
-        <div className="text-2xl font-bold text-verde">
-          Ta!
+        <div className="text-2xl font-bold text-azulgris">
+          Ta.<span className="text-verde">´</span>
         </div>
       </div>
       

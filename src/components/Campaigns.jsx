@@ -26,7 +26,7 @@ const Campaigns = () => {
                 </div>
                 <div className="p-6 text-center">
                   <h3 className="text-xl font-semibold text-azulgris">
-                    Covid-19
+                    Covid 19
                   </h3>
                 </div>
               </div>

@@ -10,7 +10,7 @@ const Hero = () => {
       <div className="w-1/2 bg-crema flex flex-col justify-center">
         <div className="max-w-full px-16">
           {/* Main heading */}
-          <h1 className="text-5xl font-bold text-verde mb-6 leading-tight">
+          <h1 className="text-7xl font-bold text-azulgris mb-6 leading-tight">
             Charity Is An Act Of A Soft Heart.
           </h1>
           
