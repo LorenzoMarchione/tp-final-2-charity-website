@@ -37,18 +37,18 @@ const Statistics = () => {
   ];
 
   return (
-    <section className="bg-teal-800 py-20 relative overflow-hidden">
+    <section className="bg-verde py-20 relative overflow-hidden">
       {/* Background decorative semicircles */}
       {/* Top semicircles container - aligned with 2nd and 4th icons */}
       <div className="absolute top-0 left-0 w-full h-8">
-        <div className="absolute left-3/10 w-16 h-8 bg-teal-600 opacity-30" style={{borderRadius: '0 0 32px 32px'}}></div>
-        <div className="absolute left-7/10 w-16 h-8 bg-teal-600 opacity-30" style={{borderRadius: '0 0 32px 32px'}}></div>
+        <div className="absolute left-3/10 w-16 h-8 bg-verdeoscuro opacity-30" style={{borderRadius: '0 0 32px 32px'}}></div>
+        <div className="absolute left-7/10 w-16 h-8 bg-verdeoscuro opacity-30" style={{borderRadius: '0 0 32px 32px'}}></div>
       </div>
       
       {/* Bottom semicircles container - aligned with 1st and 3rd icons */}
       <div className="absolute bottom-0 left-0 w-full h-8">
-        <div className="absolute left-1/10 w-16 h-8 bg-teal-600 opacity-30" style={{borderRadius: '32px 32px 0 0'}}></div>
-        <div className="absolute left-5/10 w-16 h-8 bg-teal-600 opacity-30" style={{borderRadius: '32px 32px 0 0'}}></div>
+        <div className="absolute left-1/10 w-16 h-8 bg-verdeoscuro opacity-30" style={{borderRadius: '32px 32px 0 0'}}></div>
+        <div className="absolute left-5/10 w-16 h-8 bg-verdeoscuro opacity-30" style={{borderRadius: '32px 32px 0 0'}}></div>
       </div>
       
       <div className="container px-4">

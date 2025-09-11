@@ -7,46 +7,46 @@ import persona4 from '../assets/images/persona4-removebg.png';
 const Team = () => {
   const teamMembers = [
     {
-      name: "Lily Gomez",
+      name: "Abdel Latif",
       position: "Founder",
       image: <img src={persona1} alt="persona1" className="absolute bottom-7 right-0.5 w-full h-full object-cover" style={{borderBottomLeftRadius: '50% 35%', borderBottomRightRadius: '50% 35%'}} />,
-      bgColor: "bg-yellow-300",
+      bgColor: "bg-amarillo",
       accentColor: "border-yellow-500"
     },
     {
       name: "Dm Lincoln",
       position: "Co-Founder",
       image: <img src={persona2} alt="persona2" className="absolute bottom-7 right-0.5 w-full h-full object-cover" style={{borderBottomLeftRadius: '50% 35%', borderBottomRightRadius: '50% 35%'}} />,
-      bgColor: "bg-teal-600",
-      accentColor: "border-teal-800"
+      bgColor: "bg-verde",
+      accentColor: "border-verdeoscuro"
     },
     {
-      name: "Serena Mei",
+      name: "John Doe",
       position: "Manager",
       image: <img src={persona3} alt="persona3" className="absolute bottom-7 right-0.5 w-full h-full object-fill" style={{borderBottomLeftRadius: '50% 35%', borderBottomRightRadius: '50% 35%'}} />,
-      bgColor: "bg-yellow-300",
+      bgColor: "bg-amarillo",
       accentColor: "border-yellow-500"
     },
     {
-      name: "Abdel Latif",
+      name: "Lily Gomez",
       position: "Supervisor",
       image: <img src={persona4} alt="persona4" className="absolute bottom-7 right-0.5 w-full h-full object-cover" style={{borderBottomLeftRadius: '50% 35%', borderBottomRightRadius: '50% 35%'}} />,
-      bgColor: "bg-teal-600",
+      bgColor: "bg-verde",
       accentColor: "border-teal-800"
     }
   ];
 
   return (
-    <section className="bg-amber-50 py-20 relative">
+    <section className="bg-crema py-20 relative">
       {/* Top divider line */}
       
-      <div className="container mx-auto px-4 pt-8 border-t-1 border-gray-800">
+      <div className="container mx-auto px-4 pt-8 border-t-1 border-azulgris">
         {/* Section header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-800 mb-4 font-serif">
+          <h2 className="text-4xl font-bold text-azulgris mb-4 font-serif">
             Our Team
           </h2>
-          <div className="w-24 h-px bg-gray-400 mx-auto"></div>
+          <div className="w-24 h-px bg-azulgris mx-auto"></div>
         </div>
         
         {/* Team members grid */}
@@ -70,10 +70,10 @@ const Team = () => {
               
               {/* Member info */}
               <div>
-                <h3 className="text-lg font-semibold text-gray-800 mb-1">
+                <h3 className="text-lg font-semibold text-azulgris mb-1">
                   {member.name}
                 </h3>
-                <p className="text-sm text-gray-600">
+                <p className="text-sm text-azulgris">
                   {member.position}
                 </p>
               </div>
