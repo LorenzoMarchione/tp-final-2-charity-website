@@ -10,7 +10,7 @@ const FooterCTA = () => {
         <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="lg:w-1/2">
             <h2 className="text-4xl font-bold text-white leading-tight">
-              Let's Help Other With Your Charity
+              Let<span className="font-sans">'</span>s Help Other With Your Charity
             </h2>
           </div>
           
