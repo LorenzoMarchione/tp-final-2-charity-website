@@ -9,28 +9,28 @@ const Team = () => {
     {
       name: "Lily Gomez",
       position: "Founder",
-      image: <img src={persona1} alt="persona1" className="absolute bottom-0 right-0" />,
+      image: <img src={persona1} alt="persona1" className="absolute bottom-7 right-0.5 w-full h-full object-cover" style={{borderBottomLeftRadius: '50% 35%', borderBottomRightRadius: '50% 35%'}} />,
       bgColor: "bg-yellow-300",
       accentColor: "border-yellow-500"
     },
     {
       name: "Dm Lincoln",
       position: "Co-Founder",
-      image: <img src={persona2} alt="persona2" className="w-full h-full object-cover" />,
+      image: <img src={persona2} alt="persona2" className="absolute bottom-7 right-0.5 w-full h-full object-cover" style={{borderBottomLeftRadius: '50% 35%', borderBottomRightRadius: '50% 35%'}} />,
       bgColor: "bg-teal-600",
       accentColor: "border-teal-800"
     },
     {
       name: "Serena Mei",
       position: "Manager",
-      image: <img src={persona3} alt="persona3" className="w-full h-full object-cover" />,
+      image: <img src={persona3} alt="persona3" className="absolute bottom-7 right-0.5 w-full h-full object-fill" style={{borderBottomLeftRadius: '50% 35%', borderBottomRightRadius: '50% 35%'}} />,
       bgColor: "bg-yellow-300",
       accentColor: "border-yellow-500"
     },
     {
       name: "Abdel Latif",
       position: "Supervisor",
-      image: <img src={persona4} alt="persona4" className="w-full h-full object-cover" />,
+      image: <img src={persona4} alt="persona4" className="absolute bottom-7 right-0.5 w-full h-full object-cover" style={{borderBottomLeftRadius: '50% 35%', borderBottomRightRadius: '50% 35%'}} />,
       bgColor: "bg-teal-600",
       accentColor: "border-teal-800"
     }
@@ -62,7 +62,7 @@ const Team = () => {
                   <div className={`absolute w-36 h-36 border-2 ${member.accentColor} rounded-full opacity-50`} style={{top: '-8px', left: '-8px'}}></div>
                   
                   {/* Profile image */}
-                  <div className="w-24 h-24 bg-white rounded-full flex items-center justify-center text-4xl relative z-10">
+                  <div className="w-48 h-48 rounded-full flex items-center justify-center text-4xl relative z-10">
                     {member.image}
                   </div>
                 </div>
