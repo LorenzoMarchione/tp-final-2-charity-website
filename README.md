@@ -1,12 +1,37 @@
-# React + Vite
+# Sitio Web de Caridad - Ta!
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Captura del diseño final](./sitio-web-screenshot.png)
 
-Currently, two official plugins are available:
+## Descripción del Proyecto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Sitio web moderno para una organización de caridad llamada "Ta!". El proyecto presenta un diseño elegante con una paleta de colores en tonos verdes y amarillos, tipografías personalizadas (Recoleta y Ultine), y componentes interactivos que incluyen:
 
-## Expanding the ESLint configuration
+- **Header dividido** con navegación intuitiva
+- **Sección Hero** con call-to-action y reproductor de video circular
+- **Estadísticas** con iconos de Lucide React y semicírculos decorativos
+- **Campañas** organizadas en layout asimétrico
+- **Sobre Nosotros** con imagen semicircular integrada
+- **Equipo** con perfiles de miembros y líneas curvas decorativas
+- **Testimonios** con rating y navegación
+- **Footer CTA** con máscara de curvas personalizada
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologías Utilizadas
+
+- **React 18** con Vite
+- **Tailwind CSS** con configuración personalizada
+- **Lucide React** para iconos
+- **Fuentes personalizadas** (Recoleta y Ultine)
+
+## Características Destacadas
+
+- ✨ Diseño moderno con formas geométricas y curvas
+- 🎨 Paleta de colores personalizada en tonos naturales
+- 🎯 Componentes reutilizables y bien estructurados
+- 🖼️ Imágenes optimizadas con formas personalizadas
+- 🎭 Animaciones y transiciones suaves
+
+## Link al Deploy
+
+[Ver sitio en vivo](https://tu-deploy-url.com)
+
+---
