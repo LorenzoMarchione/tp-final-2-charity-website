@@ -1,7 +1,18 @@
 @import "tailwindcss";
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+
+
+@theme {
+  --color-midnight: #121063;
+  --color-tahiti: #3ab7bf;
+  --color-bermuda: #78dcca;
+  --color-verdeclaro: #137D69;
+  --color-verdeoscuro: #0B6051;
+  --color-verde: #00715D;
+  --color-pantano: #1C261A;
+  --color-azulgris: #243435;
+  --color-amarillo: #FDD65B;
+  --color-crema: #F9F4E8;
+}
 
 @layer base {
   html {
