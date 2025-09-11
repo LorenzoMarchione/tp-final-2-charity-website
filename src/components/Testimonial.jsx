@@ -1,4 +1,5 @@
 import React from 'react';
+import fotofrente from '../assets/images/foto-frente.png';
 
 const Testimonial = () => {
   return (
@@ -13,11 +14,9 @@ const Testimonial = () => {
             <div className="lg:w-1/3 text-center">
               <div className="relative mb-6">
                 {/* Image with semicircular top */}
-                <div className="w-96 h-96 bg-gray-300 overflow-hidden mx-auto relative" style={{borderRadius: '0 0 50% 50%'}}>
-                  <div className="w-full h-full bg-gradient-to-br from-gray-400 to-gray-500 flex items-center justify-center">
-                    <div className="text-center text-white">
-                      <div className="text-4xl">👨‍💼</div>
-                    </div>
+                <div className="w-96 h-96 bg-yellow-400 overflow-hidden mx-auto relative" style={{borderRadius: '0 0 50% 50%'}}>
+                  <div className="w-full h-full bg-yellow-400 flex items-center justify-center">
+                    <img src={fotofrente} alt="fotofrente" className="absolute bottom-0 left-10 w-full h-full object-cover" />
                   </div>
                   
                   {/* Rating Badge - positioned on top-left corner of image */}
